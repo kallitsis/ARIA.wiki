@@ -1,1 +1,1 @@
-Welcome to the ARIA wiki!
+Welcome to the ARIA documentation!
