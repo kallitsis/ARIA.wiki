@@ -30,7 +30,7 @@ Before running ARIA, you need to create a `credentials.py` file on your local ma
 
    ECOINVENT_USERNAME = 'your_ecoinvent_username'
    ECOINVENT_PASSWORD = 'your_ecoinvent_password'
-   OPENAI_API_KEY = "your_openai_api_key"
+   OPENAI_API_KEY = 'your_openai_api_key'
    ```
 
 5. Save and close the file.
