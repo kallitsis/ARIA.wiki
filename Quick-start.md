@@ -1,9 +1,9 @@
 # Quick start guide
 
-This guide will help you set up and start using ARIA quickly. Running ARIA requires an active [Ecoinvent license] (https://ecoinvent.org/licenses/) .
+This guide will help you set up and start using ARIA quickly. Running ARIA requires an active [Ecoinvent license](https://ecoinvent.org/licenses/) and an [OpenAI API key](https://platform.openai.com/account/api-keys).
 ---
 
-## 1️⃣ Setting Up Credentials
+## 1️⃣ Setting up credentials
 
 Before running ARIA, you need to create a `credentials.py` file on your local machine. This file is **not** included in the repository for security reasons, so you must create it manually.
 
@@ -28,8 +28,9 @@ Before running ARIA, you need to create a `credentials.py` file on your local ma
    ```python
    # credentials.py
 
-   OPENAI_API_KEY = "your_openai_api_key_here"
-   OTHER_API_KEY = "your_other_api_key_here"  # Add any other necessary keys
+   ECOINVENT_USERNAME = 'your_ecoinvent_username'
+   ECOINVENT_PASSWORD = 'your_ecoinvent_password'
+   OPENAI_API_KEY = "your_openai_api_key"
    ```
 
 5. Save and close the file.
