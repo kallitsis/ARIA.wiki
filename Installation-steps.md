@@ -1,13 +1,19 @@
-**Using pip**
+# 🚀 Installation Steps
 
+Follow the instructions below to install ARIA on your system.
+
+---
+
+## 1️⃣ Installing ARIA
+
+### **Using pip**
 To install ARIA using `pip`, run the following command:
 
 ```bash
 pip install ARIA
 ```
 
-**From source**
-
+### **From Source**
 To install ARIA from the source, use the following commands:
 
 ```bash
@@ -16,9 +22,11 @@ cd aria
 pip install .
 ```
 
-**Requirements**
+---
 
-ARIA requires the following dependencies to function properly:
+## 2️⃣ Required Dependencies
+
+ARIA requires the following dependencies to function properly. These will be installed automatically, but you can verify them if needed:
 
 ```bash
 brightway2>=2.4.6
@@ -31,6 +39,10 @@ pytest>=8.3.5
 tabulate>=0.9.0
 requests>=2.31.0
 ```
+
+---
+
+Now that ARIA is installed, proceed to the **[Quick Start Guide](Quick-start-guide)** to configure and start using ARIA! 🚀
 
 
 
