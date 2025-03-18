@@ -1,6 +1,6 @@
 # Quick start guide
 
-This guide will help you set up and start using ARIA quickly. Running ARIA requires an active [Ecoinvent license] (https://ecoinvent.org/licenses/)  
+This guide will help you set up and start using ARIA quickly. Running ARIA requires an active [Ecoinvent license] (https://ecoinvent.org/licenses/) .
 ---
 
 ## 1️⃣ Setting Up Credentials
