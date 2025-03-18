@@ -1,2 +1,36 @@
-# Using pip
-`pip install ARIA`
+**Using pip**
+
+To install ARIA using `pip`, run the following command:
+
+```bash
+pip install ARIA
+```
+
+**From source**
+
+To install ARIA from the source, use the following commands:
+
+```bash
+git clone https://github.com/kallitsis/aria.git
+cd aria
+pip install .
+```
+
+**Requirements**
+
+ARIA requires the following dependencies to function properly:
+
+```bash
+brightway2>=2.4.6
+pandas>=2.2.2
+openai>=1.57.0
+matplotlib>=3.8.4
+plotly>=6.0.0
+seaborn>=0.13.2
+pytest>=8.3.5
+tabulate>=0.9.0
+requests>=2.31.0
+```
+
+
+
