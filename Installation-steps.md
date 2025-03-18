@@ -1,4 +1,4 @@
-# 🚀 Installation Steps
+# Installation Steps
 
 Follow the instructions below to install ARIA on your system.
 
