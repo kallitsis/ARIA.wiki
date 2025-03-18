@@ -181,3 +181,134 @@ once the data inputs are loaded, the next step is to initialize the openAI API c
 this will allow ARIA to interact with openAI's API for various tasks. the client is now ready to be used in subsequent steps.  
 
 ---
+
+## 6️⃣ running the analysis  
+
+once the data is loaded and the openAI API client is initialised, the final step is to **run the analysis**. this involves processing the data using ARIA’s search-and-select workflow.  
+
+### **steps to run the analysis**  
+
+1. **import search_workflow module**  
+   ```python
+   from ARIA.search_workflow import process_dataframe   
+   ```
+2. **run the search-and-select workflow**  
+   ```python
+   processed_df = process_dataframe(
+       data_frame,
+       db=db,
+       client=openai,
+       system_message="You are an LCA domain expert. Please pick the best match.", #Optionally, add specific information related to your goal and scope definition
+       locations=["GLO", "RoW", "UK"] #Add any locations of focus based on Ecoinvent country codes
+   )
+   ```
+
+6. **print the final dataframe with chatGPT results**  
+   ```python
+   print(processed_df.to_string(index=False))
+   ```
+
+---
+
+### **what this does**  
+- loads the **ecoinvent database** into the brightway2 project.  
+- configures the **openAI API client**.  
+- reads the **excel data inputs** into a **pandas dataframe**.  
+- processes the dataframe using **ARIA’s search-and-select workflow**.  
+- outputs a **final dataframe** with **chatGPT-generated results**.  
+
+## 7️⃣ processing the dataframe  
+
+after the initial analysis, the next step is to **process the dataframe** to refine and prepare the data for impact assessment.  
+
+### **steps to process the dataframe**  
+
+1. **import the required function**  
+   ```python
+   from ARIA.ecoinvent_processing import process_ecoinvent_dataframe
+   ```
+
+2. **process the dataframe**  
+   ```python
+   processed_df = process_ecoinvent_dataframe(data_frame)
+   ```
+
+3. **print the processed dataframe**  
+   ```python
+   print(processed_df.to_string(index=False))
+   ```
+
+### **what this does**  
+- cleans and processes the **input dataframe**.  
+- structures the data for **impact assessment**.  
+- prepares it for further **LCA analysis**.  
+
+---
+
+## 8️⃣ performing impact assessment  
+
+after processing the data, the next step is to **run the life cycle impact assessment (LCIA)**.  
+
+### **steps to perform impact assessment**  
+
+1. **import required modules**  
+   ```python
+   from ARIA.impact_assessment import run_impact_assessment
+   ```
+
+2. **define LCIA methods**  
+   ```python
+   lcia_method = [
+       ('EF v3.1', 'climate change', 'global warming potential (GWP100)'),
+       ('EF v3.1', 'material resources: metals/minerals', 'abiotic depletion potential (ADP)'),
+       ('EF v3.1', 'water use', 'deprivation-weighted water consumption'),
+       ('EF v3.1', 'acidification', 'accumulated exceedance (AE)'),
+       ('EF v3.1', 'ecotoxicity: freshwater', 'comparative toxic unit for ecosystems (CTUe)'),
+       ('EF v3.1', 'human toxicity: carcinogenic', 'comparative toxic unit for humans (CTUh)'),
+       ('EF v3.1', 'ozone depletion', 'ozone depletion potential (ODP)'),
+       ('EF v3.1', 'particulate matter formation', 'impact on human health'),
+       ('EF v3.1', 'photochemical oxidant formation', 'tropospheric ozone increase'),
+   ]
+   ```
+
+3. **run the impact assessment**  
+   ```python
+   processed_df = run_impact_assessment(processed_df, lcia_method)
+   ```
+
+4. **print the updated dataframe**  
+   ```python
+   print(processed_df)
+   ```
+
+### **what this does**  
+- applies **life cycle impact assessment methods**.  
+- calculates **environmental impact indicators**.  
+- updates the dataframe with **impact results**.  
+
+---
+
+## 9️⃣ visualising results  
+
+after performing the impact assessment, the final step is to **visualise the results** using waterfall charts.  
+
+### **steps to plot LCIA results**  
+
+1. **import the plotting function**  
+   ```python
+   from ARIA.plot_lcia import plot_lcia_waterfall_charts
+   ```
+
+2. **run the visualization function**  
+   ```python
+   plot_lcia_waterfall_charts(processed_df)
+   ```
+
+### **what this does**  
+- generates **waterfall charts** for impact assessment results.  
+- provides **clear and structured visualizations** of **environmental impact indicators**.  
+- helps in **interpreting and communicating** LCA findings.  
+
+---
+
+✅ With this final step, you have **completed the full ARIA workflow**! Your **life cycle analysis results are now ready for interpretation and reporting.**  
