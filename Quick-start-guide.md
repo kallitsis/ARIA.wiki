@@ -118,7 +118,7 @@ ARIA provides an AppleScript-based method to open Excel automatically.
 
 5. Read and clean the data from Excel:  
    ```python
-   data_frame = read_and_clean_excel(file_path, usecols="A:C", nrows=12)
+   data_frame = read_and_clean_excel(file_path, usecols="A:C", nrows="only_rows_that_include_data")
    ```
 
 6. Print the imported data:  
