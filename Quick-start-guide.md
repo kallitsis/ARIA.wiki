@@ -1,6 +1,6 @@
 # Quick start guide
 
-This guide will help you set up and start using ARIA quickly. Running ARIA requires an active [Ecoinvent license](https://ecoinvent.org/licenses/) and an [OpenAI API key](https://platform.openai.com/account/api-keys).
+This guide will help you set up and start using ARIA quickly. Running ARIA requires an active [Ecoinvent license](https://ecoinvent.org/licenses/) and an [OpenAI API key](https://platform.openai.com/account/api-keys). Go to **[Purchasing OpenAI API Credits](Purchasing-OpenAI-API-credits)** to learn more about how to set this up.
 
 ---
 
