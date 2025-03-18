@@ -18,5 +18,3 @@ Welcome to the ARIA documentation! This guide provides all the necessary informa
 
 ARIA is a powerful tool designed to...
 
-*(Continue with your home page content here.)*
-
