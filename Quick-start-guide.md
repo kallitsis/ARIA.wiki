@@ -1,9 +1,10 @@
 # Quick start guide
 
 This guide will help you set up and start using ARIA quickly. Running ARIA requires an active [Ecoinvent license](https://ecoinvent.org/licenses/) and an [OpenAI API key](https://platform.openai.com/account/api-keys).
+
 ---
 
-## 1️⃣ Setting up credentials
+## 1️⃣ Setting Up Credentials
 
 Before running ARIA, you need to create a `credentials.py` file on your local machine. This file is **not** included in the repository for security reasons, so you must create it manually.
 
@@ -35,13 +36,24 @@ Before running ARIA, you need to create a `credentials.py` file on your local ma
 
 5. Save and close the file.
 
-### **Important Notes**
-- **Do not share this file** or upload it to GitHub, as it contains sensitive information.
-- To prevent accidental uploads, add `credentials.py` to your `.gitignore` file:
+---
+
+## 2️⃣ Securing Your Credentials
+
+Since `credentials.py` contains sensitive information, you should ensure it is not accidentally uploaded.
+
+### **Steps to Prevent Accidental Uploads**
+- Add `credentials.py` to your `.gitignore` file:
   ```bash
   echo "credentials.py" >> .gitignore
   ```
+- Verify that the file is ignored by running:
+  ```bash
+  git status
+  ```
+  The `credentials.py` file should not appear in the list of tracked files.
 
 ---
 
-Now that your credentials are set up, you're ready for the next steps! 🚀
+✅ Now that your credentials are set up and secured, you're ready to proceed with **[Installing ARIA](Installation-steps)**! 🚀
+
