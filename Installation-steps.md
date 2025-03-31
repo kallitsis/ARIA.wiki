@@ -13,7 +13,7 @@ To install ARIA using `pip`, run the following command:
 pip install ARIA
 ```
 
-### **From Source**
+### **From source**
 To install ARIA from the source, use the following commands:
 
 ```bash
@@ -24,7 +24,7 @@ pip install .
 
 ---
 
-## 2️⃣ Required Dependencies
+## 2️⃣ Required dependencies
 
 ARIA requires the following dependencies to function properly. These will be installed automatically, but you can verify them if needed:
 
