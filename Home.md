@@ -10,7 +10,7 @@ Welcome to the ARIA documentation! This guide provides all the necessary informa
 - [Introduction](Introduction)
 - [Installation steps](Installation-steps)
 - [Quick start guide](Quick-start-guide)
-- [Purchasing OpenAI API Credits](Purchasing-OpenAI-API-credits)
+- [Purchasing OpenAI API credits](Purchasing-OpenAI-API-credits)
 
 ---
 
