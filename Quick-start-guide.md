@@ -6,7 +6,7 @@ This guide will help you set up and start using ARIA quickly. Running ARIA requi
 
 ---
 
-## 1️⃣ setting up credentials  
+## 1️⃣ Setting up credentials  
 
 Before running ARIA, you need to create a `credentials.py` file on your local machine. This file is **not** included in the repository for security reasons, so you must create it manually.  
 
@@ -40,7 +40,7 @@ Before running ARIA, you need to create a `credentials.py` file on your local ma
 
 ---
 
-## 2️⃣ securing your credentials  
+## 2️⃣ Securing your credentials  
 
 Since `credentials.py` contains sensitive information, you should ensure it is not accidentally uploaded.  
 
@@ -57,11 +57,11 @@ Since `credentials.py` contains sensitive information, you should ensure it is n
 
 ---
 
-## 3️⃣ setting up a brightway project  
+## 3️⃣ Setting up a brightway project  
 
-Once your credentials are set up, the next step is to initialize a **Brightway project** and load the **Ecoinvent database**.  
+Once your credentials are set up, the next step is to initialise a **Brightway project** and load the **Ecoinvent database**.  
 
-### **steps to set up a brightway project**  
+### **Steps to set up a brightway project**  
 1. Ensure you have installed all dependencies, including **Brightway2**.  
 2. Import the `setup_brightway_project` function from ARIA:  
    ```python
@@ -76,7 +76,7 @@ Once your credentials are set up, the next step is to initialize a **Brightway p
    system_model = "cutoff"                # change this to "cutoff", "apos", or "consequential"
    ```
 
-4. Initialize or load the **Brightway2 project** and **Ecoinvent database**:  
+4. Initialise or load the **Brightway2 project** and **Ecoinvent database**:  
    ```python
    ecoinvent_db = setup_brightway_project(project_name, ecoinvent_version, system_model)
    ```
@@ -88,7 +88,7 @@ Once your credentials are set up, the next step is to initialize a **Brightway p
 
 ---
 
-## 4️⃣ loading data inputs from excel  
+## 4️⃣ Loading data inputs from excel  
 
 Now that your Brightway project is set up, the next step is to load **data inputs from an Excel file**.  
 
@@ -129,7 +129,7 @@ ARIA provides an AppleScript-based method to open Excel automatically.
 
 ---
 
-### **for windows users**  
+### **For windows users**  
 macOS-specific AppleScript won't work on Windows, so you should open the Excel file manually before proceeding.  
 
 #### **steps to load data (windows)**  
@@ -157,23 +157,23 @@ macOS-specific AppleScript won't work on Windows, so you should open the Excel f
 
 ---
 
-### **what this does**  
+### **What this does**  
 - opens the Excel file for user input (automated on macOS, manual on Windows).  
 - reads **specific columns and rows** from the file.  
 - cleans the data and loads it into a **pandas dataframe** for further processing.  
 
-## 5️⃣ initializing the openAI API client  
+## 5️⃣ Initialising the openAI API client  
 
-once the data inputs are loaded, the next step is to initialize the openAI API client.  
+Once the data inputs are loaded, the next step is to initialize the openAI API client.  
 
 ### **steps to initialize the openAI client**  
-1. import the client creation function from ARIA:  
+1. Import the client creation function from ARIA:  
    ```python
    from ARIA.openai_client import create_openai_client
    from credentials import OPENAI_API_KEY as default_api_key
    ```
 
-2. initialise the openAI client using the API key stored in `credentials.py`:  
+2. Initialise the openAI client using the API key stored in `credentials.py`:  
    ```python
    client = create_openai_client(default_api_key)
    ```
@@ -182,7 +182,7 @@ this will allow ARIA to interact with openAI's API for various tasks. the client
 
 ---
 
-## 6️⃣ running the analysis  
+## 6️⃣ Running the analysis  
 
 once the data is loaded and the openAI API client is initialised, the final step is to **run the analysis**. this involves processing the data using ARIA’s search-and-select workflow.  
 
@@ -210,14 +210,14 @@ once the data is loaded and the openAI API client is initialised, the final step
 
 ---
 
-### **what this does**  
+### **What this does**  
 - loads the **ecoinvent database** into the brightway2 project.  
 - configures the **openAI API client**.  
 - reads the **excel data inputs** into a **pandas dataframe**.  
 - processes the dataframe using **ARIA’s search-and-select workflow**.  
 - outputs a **final dataframe** with **chatGPT-generated results**.  
 
-## 7️⃣ processing the dataframe  
+## 7️⃣ Processing the dataframe  
 
 after the initial analysis, the next step is to **process the dataframe** to refine and prepare the data for impact assessment.  
 
@@ -238,14 +238,14 @@ after the initial analysis, the next step is to **process the dataframe** to ref
    print(processed_df.to_string(index=False))
    ```
 
-### **what this does**  
+### **What this does**  
 - cleans and processes the **input dataframe**.  
 - structures the data for **impact assessment**.  
 - prepares it for further **LCA analysis**.  
 
 ---
 
-## 8️⃣ performing impact assessment  
+## 8️⃣ Performing impact assessment  
 
 after processing the data, the next step is to **run the life cycle impact assessment (LCIA)**.  
 
@@ -288,7 +288,7 @@ after processing the data, the next step is to **run the life cycle impact asses
 
 ---
 
-## 9️⃣ visualising results  
+## 9️⃣ Visualising results  
 
 after performing the impact assessment, the final step is to **visualise the results** using waterfall charts.  
 
@@ -304,7 +304,7 @@ after performing the impact assessment, the final step is to **visualise the res
    plot_lcia_waterfall_charts(processed_df)
    ```
 
-### **what this does**  
+### **What this does**  
 - generates **waterfall charts** for impact assessment results.  
 - provides **clear and structured visualizations** of **environmental impact indicators**.  
 - helps in **interpreting and communicating** LCA findings.  
