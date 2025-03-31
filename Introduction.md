@@ -4,4 +4,4 @@ A typical workflow of how ARIA works in practice is illustrated below:
 
 ![aria_workflow](https://github.com/user-attachments/assets/536fa540-7418-4abc-b6b1-5821eab59bd5)
 
-If this looks interesting, go straight to 
+If this looks interesting, go straight to [Installation Steps](Installation-steps)
