@@ -10,7 +10,7 @@ Follow the instructions below to install ARIA on your system.
 To install ARIA using `pip`, run the following command:
 
 ```bash
-pip install ARIA
+pip install git+https://github.com/kallitsis/ARIA.git
 ```
 
 ### **From source**
